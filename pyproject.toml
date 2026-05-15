@@ -1,0 +1,13 @@
+[project]
+name = "mcp-harness-state"
+version = "0.1.0"
+description = "FastMCP + SQLAlchemy + SQLite state server for harness-sdd"
+requires-python = ">=3.11"
+dependencies = [
+    "fastmcp>=2.0.0",
+    "sqlalchemy>=2.0.0",
+    "pydantic>=2.0.0",
+]
+
+[tool.setuptools]
+py-modules = ["server"]
